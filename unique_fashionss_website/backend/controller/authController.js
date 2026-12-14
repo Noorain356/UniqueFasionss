@@ -2,7 +2,7 @@ import User from "../model/userModel.js";
 import bcrypt from "bcryptjs";
 import validator from "validator";
 import { genToken } from "../config/token.js";
-
+import { genToken1 } from "../config/token.js";
 export const registration = async (req, res) => {
     try {
         const { name, email, password } = req.body;
@@ -93,5 +93,25 @@ export const googleLogin = async (req, res) => {
           console.log("googleLogin error",error);
              res.status(500).json({ 
                 message: error.message });
+    }
+}
+
+export const adminLogin = async (req, res) => {
+    try{
+        let {email,password} = req.body;
+        if(email === process.env.ADMIN_EMAIL && password === process.env.ADMIN_PASSWORD){
+            let token = await genToken1(email);
+            res.cookie("token", token, {
+                httpOnly: true,
+                secure: false,
+                sameSite: "strict",
+                maxAge: 7 * 24 * 60 * 60 * 1000
+            })
+            return res.status(200).json(token);
+        }
+        return res.status(400).json({ message: "Invalid admin credentials" });
+    } catch(error){
+        console.log("adminLogin error",error);
+        return res.status(500).json({ message:`AdminLogin error ${error}` });
     }
 }

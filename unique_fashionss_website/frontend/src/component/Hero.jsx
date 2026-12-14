@@ -19,7 +19,7 @@ function Hero({ heroData, heroCount, setHeroCount }) {
                     {heroData.text2}
                 </p>
             </div>
-            <div className={`mt-3 flex items-center gap-2 sm:mt-5 sm:gap-3 ${heroCount <= 2 ? "lg:justify-center" : ""}`} aria-label="Hero slides">
+            <div className={`mt-3 flex items-center justify-center gap-1 sm:mt-5 sm:gap-3 ${heroCount <= 2 ? "lg:justify-center" : ""}`} aria-label="Hero slides">
                 {[0, 1, 2, 3].map((slide) => (
                     <button
                         key={slide}
@@ -31,7 +31,7 @@ function Hero({ heroData, heroCount, setHeroCount }) {
                     >
                         <FaCircle
                             aria-hidden="true"
-                            className={`h-2.5 w-2.5 sm:h-3 sm:w-3 ${heroCount === slide ? "text-orange-400" : "text-white"}`}
+                            className={`h-2 w-2 sm:h-3 sm:w-3 ${heroCount === slide ? "text-orange-400" : "text-white"}`}
                         />
                     </button>
                 ))}

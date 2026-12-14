@@ -29,10 +29,10 @@ function Nav() {
         }
     }
     return (
-        <div className='w-full h-[80px] bg-[#FCFBF4] z-10 fixed top-0 flex items-center justify-between px-[1px] md:px-[2px] lg:px-[30px] shadow-md shadow-[#D6B56D] '>
+        <div className='w-full h-[90px] bg-[#FCFBF4] z-10 fixed top-0 flex items-center justify-between px-[1px] md:px-[2px] lg:px-[30px] shadow-md shadow-[#D6B56D] '>
             
             <div className='w-[30%] shrink-0 flex items-center justify-start gap-[4px] xl:w-[30%] md:w-auto lg:w-auto lg:gap-[10px]'> <img src={Logo} alt="" className='w-[68px] shrink-0 object-contain lg:w-[100px] items-center'/>
-                <h1 className='text-[22px] lg:text-[35px] text-[#806044] font-[Poppins] font-semibold'>UniqueFashionss</h1>
+                <h1 className='text-[22px] lg:text-[35px] text-[#C9A227] font-[Poppins] font-semibold'>UniqueFashionss</h1>
             
 
             </div>

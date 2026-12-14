@@ -55,9 +55,9 @@ function Registration() {
     };
     return (
         <div className="relative isolate w-full min-h-screen overflow-hidden bg-gradient-to-br from-[#071A14] via-[#102820] to-[#04110D] text-white flex flex-col items-center justify-center">
-            <div className='w-[100%] h-[80px] flex items-center justify-start px-[30px] gap-[10px] cursor-pointer' onClick={() => navigate("/")}>
-                <img className='w-[100px]' src={Logo} alt="" />
-                <h1 className='text-[22px] font-sans'>UniqueFashionss</h1>
+            <div className='w-full h-[40px] flex items-center justify-start px-[30px] gap-[10px] cursor-pointer -translate-y-[35px]' onClick={() => navigate("/")}>
+                <img className='w-[120px]' src={Logo} alt="" />
+                <h1 className='text-[25px] font-sans'>UniqueFashionss</h1>
             </div>
             <div className='w-full flex flex-col items-center -translate-y-5'>
                 <div className='w-[100%] h-[100px] flex items-center justify-center flex-col gap-[10px]'>
